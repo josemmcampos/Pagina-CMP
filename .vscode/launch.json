@@ -1,0 +1,31 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "msedge",
+            "request": "launch",
+            "name": "🔵 Edge - Hospital Militar",
+            "file": "${workspaceFolder}/index.html",
+            "webRoot": "${workspaceFolder}",
+            "userDataDir": true
+        },
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "🦁 Brave - Hospital Militar",
+            "file": "${workspaceFolder}/index.html",
+            "webRoot": "${workspaceFolder}",
+            "runtimeExecutable": "C:/Program Files/BraveSoftware/Brave-Browser/Application/brave.exe",
+            "userDataDir": true
+        },
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "🦊 Firefox - Hospital Militar",
+            "file": "${workspaceFolder}/index.html",
+            "webRoot": "${workspaceFolder}",
+            "runtimeExecutable": "C:/Program Files/Mozilla Firefox/firefox.exe",
+            "userDataDir": true
+        }
+    ]
+}
